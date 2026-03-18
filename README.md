@@ -1,20 +1,36 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🕒 Modern Digital Clock (IST)
 
-# Run and deploy your AI Studio app
+A sleek, hardware-inspired digital clock built with **React** and **Tailwind CSS**. This application provides real-time updates specifically synchronized to **India Standard Time (IST)**, featuring a modern dark UI with smooth animations.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/37dea5b4-53f3-43be-ba0d-a835c7e7025e
+## ✨ Features
 
-## Run Locally
+- **Real-time IST Updates**: Synchronized to the `Asia/Kolkata` timezone.
+- **12/24 Hour Format**: Easily toggle between standard and military time.
+- **Seconds Display**: Option to show or hide seconds for a cleaner look.
+- **Hardware-Inspired UI**: A modern, dark aesthetic with glowing accents and hardware-style typography.
+- **Responsive Design**: Works perfectly on mobile, tablet, and desktop.
+- **Smooth Animations**: Powered by `framer-motion` for a premium feel.
 
-**Prerequisites:**  Node.js
+## 🛠️ Tech Stack
 
+- **Framework**: React.js
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Animations**: Framer Motion
+- **Time Handling**: Intl.DateTimeFormat API
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🚀 Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (v18 or higher)
+- npm or yarn
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/UmangBheda21/digital-clock-react.git
+   cd digital-clock-react
