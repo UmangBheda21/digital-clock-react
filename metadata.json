@@ -1,0 +1,5 @@
+{
+  "name": "Digital Clock",
+  "description": "A sleek, modern digital clock with real-time updates, 12/24 hour format, and a hardware-inspired aesthetic.",
+  "requestFramePermissions": []
+}
